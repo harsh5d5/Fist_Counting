@@ -1,6 +1,6 @@
 <div align="center">
 
-### Detect the fist. Detect the pad. Count every punch.
+### Count The Punch with Object detection(YOLOV8)
 
 [![YOLOv8](https://img.shields.io/badge/Ultralytics-YOLOv8-042AFF?logo=ultralytics&logoColor=white)](https://docs.ultralytics.com/)
 [![OpenCV](https://img.shields.io/badge/OpenCV-video%20pipeline-5C3EE8?logo=opencv&logoColor=white)](https://opencv.org/)
@@ -12,7 +12,7 @@ A YOLOv8 project that spots a **fist** and a **target pad** in video frames and 
 
 ---
 
-## 🎬 Demo Video
+## Demo Video
 
 [![Fist Counting demo — click for full video](assets/demo.gif)](https://github.com/harsh5d5/Fist_Counting/raw/main/input/Video%20Project%206.mp4)
 
