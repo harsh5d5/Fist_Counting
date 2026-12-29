@@ -21,21 +21,9 @@ A YOLOv8 project that spots a **fist** and a **target pad** in video frames and 
   &nbsp;·&nbsp; <code>input/Video Project 6.mp4</code> &nbsp;·&nbsp; 1920 × 1080 &nbsp;·&nbsp; 30 fps &nbsp;·&nbsp; ~63 s
 </p>
 
----
 
-## ✨ How It Works
 
-| Stage | What happens |
-| :--- | :--- |
-| **Dataset** | `train.py` downloads the Roboflow `vickky/fist-bwptr` v1 dataset and removes duplicate boxes. |
-| **Training** | Fine-tunes `yolov8s.pt` for 450 epochs at `512 × 512` on two classes: `FIst` (0) and `target_pad` (1). |
-| **Counting** | `evaluate.py` runs 32-frame batches, draws boxes, and counts one punch per **contact → release** of a fist on the pad. |
-
-🟨 Yellow = **fist** &nbsp;·&nbsp; 🟦 Blue = **target pad** &nbsp;·&nbsp; On-screen text = **total punches**
-
----
-
-## 🚀 Quick Start
+## Quick Start
 
 ```bash
 pip install ultralytics roboflow pyyaml
