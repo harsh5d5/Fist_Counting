@@ -17,8 +17,7 @@ A YOLOv8 project that spots a **fist** and a **target pad** in video frames and 
 [![Fist Counting demo — click for full video](assets/demo.gif)](https://github.com/harsh5d5/Fist_Counting/raw/main/input/Video%20Project%206.mp4)
 
 <p align="center">
-  ▶ <a href="https://github.com/harsh5d5/Fist_Counting/raw/main/input/Video%20Project%206.mp4"><strong>Watch / download the full MP4</strong></a>
-  &nbsp;·&nbsp; <code>input/Video Project 6.mp4</code> &nbsp;·&nbsp; 1920 × 1080 &nbsp;·&nbsp; 30 fps &nbsp;·&nbsp; ~63 s
+  ▶ <a href="https://github.com/harsh5d5/Fist_Counting/raw/main/input/Video%20Project%206.mp4">1920 × 1080 &nbsp;·&nbsp; 30 fps &nbsp;·&nbsp; ~63 s
 </p>
 
 
