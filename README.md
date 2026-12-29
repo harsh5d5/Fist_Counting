@@ -1,7 +1,5 @@
 <div align="center">
 
-# 🥊 Fist Counting
-
 ### Detect the fist. Detect the pad. Count every punch.
 
 [![YOLOv8](https://img.shields.io/badge/Ultralytics-YOLOv8-042AFF?logo=ultralytics&logoColor=white)](https://docs.ultralytics.com/)
