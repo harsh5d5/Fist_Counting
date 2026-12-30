@@ -1,6 +1,6 @@
 <div align="center">
 
-### Count The Punch with Object detection(YOLOV8)
+### Count The Punch with Object detection(YOLOV8) or (YOLOV26)
 
 [![YOLOv8](https://img.shields.io/badge/Ultralytics-YOLOv8-042AFF?logo=ultralytics&logoColor=white)](https://docs.ultralytics.com/)
 [![OpenCV](https://img.shields.io/badge/OpenCV-video%20pipeline-5C3EE8?logo=opencv&logoColor=white)](https://opencv.org/)
